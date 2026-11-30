@@ -25,3 +25,8 @@ The schema includes pre-written query scripts to analyze real-world library oper
 * **Conditional Filtering:** Isolates inventory segments by genre (e.g., *Fiction*) and tracks specific roles within staff contact directories.
 * **Multi-Table Relational Joins:** Deep-dives into operational history, such as cross-referencing member profiles against outstanding fine accounts, tracking full distribution logs, and identifying unpaid fees.
 * **Aggregation & Metrics Reporting:** Uses group groupings to calculate distribution concentrations across individual membership tiers and map physical book volume distribution by literary genre.
+
+---
+
+## Files
+- `library_management.sql` — schema (DDL), sample data, updates, and analysis queries
