@@ -1,4 +1,4 @@
-## Library Management System (SQL)
+## Library Management System (Oracle SQL)
 
 A structured relational database designed to track and manage a library's daily operations, including book inventory, memberships, staff roles, book loans, and penalty fines.
 
@@ -29,4 +29,4 @@ The schema includes pre-written query scripts to analyze real-world library oper
 ---
 
 ## Files
-- `library_management.sql` — schema (DDL), sample data, updates, and analysis queries
+- `library_management.sql`: schema (DDL), sample data, updates, and analysis queries
